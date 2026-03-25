@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Product List</title>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+        <link rel="stylesheet" href="style.css" />
+        <script src="main.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Products</h1>
+        </header>
+        <main>
+            <div class="container">
+                <div class="product-list-container">
+                    <div class="filter-container">
+                        <input type="text" id="search-input" placeholder="Search products..." />
+                        <select id="category-select">
+                            <option value="all" selected>All Categories</option>
+                        </select>
+                    </div>
+                    <div id="product-list" class="product-list">
+                        <!-- Product cards will be inserted here -->
+                    </div>
+                </div>
+                <div class="cart-container">
+                    <h2>Cart</h2>
+                    <div id="cart-items" class="cart-items">
+                        <!-- Cart items will be inserted here -->
+                    </div>
+                    <div class="cart-summary">
+                        <p>Total: $<span id="cart-total">0.00</span></p>
+                        <button id="checkout-btn" type="button">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
